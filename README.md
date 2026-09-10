@@ -32,7 +32,7 @@ Reproducible analyses for a household-matched case-control study of gut microbio
 
 A modular Nextflow DSL2 workflow for recovering target eukaryotic genomes from highly contaminated PacBio HiFi reads. It integrates assembly, multi-stage decontamination, quality control, reproducible HPC execution, and RNA-seq-supported protein validation.
 
-### repdist
+### [repdist](https://github.com/Yixuan39/repdist)
 
 An R/Bioconductor package for protein-language-model-informed representation distances, structure-aware sample comparison, and biomarker discovery. Bioconductor submission in progress.
 
