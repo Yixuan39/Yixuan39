@@ -42,10 +42,6 @@ An R/Bioconductor package for protein-language-model-informed representation dis
 
 Statistical modeling of interlocus gene conversion, natural selection, and paralog homogenization. This work extended the MG94 codon framework with an IGC component and evaluated competing evolutionary hypotheses using maximum-likelihood estimation and likelihood-ratio tests.
 
-### [TrIdent](https://github.com/jlmaier12/TrIdent)
-
-Implemented a DIRECT-based optimizer with an 18.5× median speedup (up to 82.7×) while maintaining interval Jaccard ≥ 0.8 across all nine benchmark cases. TrIdent is an R/Bioconductor package for detecting, classifying, and characterizing active transduction events from sequencing-coverage patterns.
-
 ## Selected publications
 
 - **Yang, Y.**, Nettifee, J., Azcarate-Peril, M. A., Muñana, K. R., & Callahan, B. (2026). Gut microbiome alterations in canine idiopathic epilepsy: a pairwise case-control study. *Animal Microbiome*. [doi:10.1186/s42523-026-00594-1](https://doi.org/10.1186/s42523-026-00594-1)
