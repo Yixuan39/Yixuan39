@@ -20,6 +20,10 @@ My work combines statistical modeling, reproducible workflows, and scientific so
 
 An ongoing project to harmonize public human gut metaproteomics data and support reproducible research on proteins of unknown function.
 
+### [repdist](https://github.com/Yixuan39/repdist)
+
+An R/Bioconductor package for protein-language-model-informed representation distances, structure-aware sample comparison, and biomarker discovery. Bioconductor submission in progress.
+
 ### [CanineEpilepsy2](https://github.com/Yixuan39/CanineEpilepsy2)
 
 *With Benjamin Callahan and Karen R. Muñana*
@@ -31,10 +35,6 @@ Reproducible analyses for a household-matched case-control study of gut microbio
 *With Lina Quesada and Benjamin Callahan · Manuscript in preparation*
 
 A modular Nextflow DSL2 workflow for recovering target eukaryotic genomes from highly contaminated PacBio HiFi reads. It integrates assembly, multi-stage decontamination, quality control, reproducible HPC execution, and RNA-seq-supported protein validation.
-
-### [repdist](https://github.com/Yixuan39/repdist)
-
-An R/Bioconductor package for protein-language-model-informed representation distances, structure-aware sample comparison, and biomarker discovery. Bioconductor submission in progress.
 
 ### [IGC-fish](https://github.com/Yixuan39/IGC-fish)
 
