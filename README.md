@@ -2,11 +2,11 @@
 
 **Computational biologist · Statistics, meta-omics, and reproducible workflows**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
-
 Hi, I'm Yixuan 👋 — a Ph.D. candidate in Bioinformatics at North Carolina State University ([Callahan Lab](https://callahanlab.cvm.ncsu.edu/)), with M.S. and B.S. training in Statistics. I work on statistical methods, protein-embedding tools, and reproducible workflows for complex biological data.
 
 ### Currently working on
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
 
 - Comparing proteins and metaproteomes in protein embedding space ([embedome](https://github.com/Yixuan39/embedome))
 - Harmonizing public human gut metaproteomics data to study proteins of unknown function
