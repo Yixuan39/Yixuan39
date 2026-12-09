@@ -6,11 +6,9 @@ Hi, I'm Yixuan 👋 — a Ph.D. candidate in Bioinformatics at North Carolina St
 
 ### Currently working on
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
-
-- Comparing proteins and metaproteomes in protein embedding space ([embedome](https://github.com/Yixuan39/embedome))
-- Harmonizing public human gut metaproteomics data to study proteins of unknown function
-- Recovering target eukaryotic genomes from contaminated PacBio HiFi reads ([targetasm](https://github.com/Yixuan39/targetasm))
+- [embedome](https://github.com/Yixuan39/embedome): Pairing protein representations with sample abundances 
+- [MetaproteomeAtlas](https://yixuan39.github.io/MetaproteomeAtlas/): Harmonizing public human gut metaproteomics data to study proteins of unknown function
+- [targetasm](https://github.com/Yixuan39/targetasm): Recovering target eukaryotic genomes from highly contaminated PacBio HiFi reads
 
 ### Selected publications
 
@@ -22,3 +20,5 @@ Hi, I'm Yixuan 👋 — a Ph.D. candidate in Bioinformatics at North Carolina St
 [Google Scholar](https://scholar.google.com/citations?user=DwgSrPIAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0003-5064-6512) · [LinkedIn](https://www.linkedin.com/in/yixuan-yang-319978184/) · [Email](mailto:yyang55@ncsu.edu)
 
 Always happy to chat about computational biology, statistics, meta-omics, and reproducible research.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
